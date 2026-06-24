@@ -2,7 +2,7 @@
   "name": "さっとメモ",
   "short_name": "さっとメモ",
   "description": "即座にメモできるアプリ",
-  "start_url": "/",
+  "start_url": "/TasksApp/",
   "display": "standalone",
   "background_color": "#f5f5f7",
   "theme_color": "#0071e3",
